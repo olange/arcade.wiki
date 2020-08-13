@@ -1,1 +1,1 @@
-* [Géométrie de l'arène](Geometry)
+* [Géométrie de l'arène](Géométrie-de-l'arène)
