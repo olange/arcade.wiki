@@ -1,1 +1,1 @@
-Welcome to the arcade wiki!
+* [Géométrie de l'arène](Geometry)
