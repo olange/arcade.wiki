@@ -11,9 +11,9 @@ Olivier has outlined two complementary goals:
 
 **Technologies** (from a newbie perspective):
 
-- learn more about WebComponents/LitElements
 - learn how to add Apollo Mutations and Subscriptions, implement on prototype
-- find out how to evolve the schema, the Apollo server code and the Apollo client code
+- learn more about WebComponents/LitElements; implement some interactive graphics on the prototype, reaching into the backend
+- find out how to evolve the schema, the Apollo server code and the Apollo client code in parallel
 - how shall we do graphics on client side: most likely svg, via d3.js? some other system?
 - what kind of database do we need on the backend?
 - we are aiming at a p2p distributed system: what network topologies? what authentication system do we need?  
