@@ -1,6 +1,9 @@
 # Topologies
 
-* [Hexagonal Grids](https://www.redblobgames.com/grids/hexagons/) from Red Blob Games, cité par David et Andréas le 14.10.2020
+* [Red Blob Games › Hexagonal Grids](https://www.redblobgames.com/grids/hexagons/) Amit, 2013–2020, cité par David et Andréas le 14.10.2020  
+  [Red Blob Games › Amit’s Thoughts on Grids › Coordinate systems](http://www-cs-students.stanford.edu/~amitp/game-programming/grids/) Amit, 09.01.2006  
+  [Red Blob Games › Hexgrids Implementation Guide](https://www.redblobgames.com/grids/hexagons/implementation.html) 06.05.2015
+* [@ZenoRogue › A cool way to implement a triangular map in a game](https://twitter.com/ZenoRogue/status/1081254363216138240) 04.01.2019 _exposes in a Tweet the problem of (linear) mapping of a grid coordinate system, that is, how to address elements of a grid system and how to efficiently pack a representation of the grid state in a datastructure_
 * [H3 geospatial indexing system](https://h3geo.org) from Uber, cité par Paul-Olivier le 22.10.2020
 * [Poetry of the Torus](https://eviau.github.io/torus/)
 * [Secrets of the Surface](http://www.zalafilms.com/secrets/)
