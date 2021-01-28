@@ -1,10 +1,12 @@
-**Goals:**
+`NOTE` needs an update, we departed from the _Apollo Server_ of our early experiments for persistence, for a server less approach, using Firebase Hosting, Firestore & Functions, as Firebase eases distributing updates to the arena in realtime — which is the only part requiring a centralized datastore. Later on, we hope to rely on peer-to-peer «local consensus» of the game state.
+
+**Goals**
 
 Olivier has outlined two complementary goals:
 - revive an old arcade game table, adding a flat screen table top, reuse existing joysticks, run software on one or more raspberry-pi boards
 - develop software to run on computers and/or mobile devices, where many players can interact, and each player can bring in a piece of game action
 
-**Paths:**
+**Paths**
 
 - how do we get there from the current D-arcade prototype consisting of one Apollo server and one Apollo client, both running on the computer via localhost?
 - should we create a few initial scenarios or user stories, work towards implementing them, revising scenarios and priorities as we go along
