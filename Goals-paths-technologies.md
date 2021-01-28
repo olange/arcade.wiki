@@ -1,4 +1,4 @@
-`NOTE` needs an update, we departed from the _Apollo Server_ of our early experiments for persistence, for a server less approach, using Firebase Hosting, Firestore & Functions, as Firebase eases distributing updates to the arena in realtime — which is the only part requiring a centralized datastore. Later on, we hope to rely on peer-to-peer «local consensus» of the game state.
+`NOTE` needs an update, we departed from the _Apollo Server_ of our early experiments for persistence, for a server less approach, using Firebase Hosting, Firestore & Functions, as Firebase eases distributing updates to the arena in realtime — which is the only part requiring a centralized datastore. Once the player chooses a game board — that is, a part of the arena to play within — and started the game, we hope to rely on peer-to-peer «local consensus» for the state of the game boards.
 
 **Goals**
 
