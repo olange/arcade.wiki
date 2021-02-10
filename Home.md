@@ -5,8 +5,9 @@
 
 ## Conception
 
-* [Géométrie de l'arène](Géométrie-de-l'arène) _references to insightful articles about grid/hex/polygonal maps, coordinate systems and serialization of the game arena_
-* [‹Game World› and ‹Game Boards›: Coordinate systems](#todo)
+* [Geometry of the game](Geometry-of-the-game:-reference-articles) _references to insightful articles about grid/hex/polygonal maps, coordinate systems and serialization of the game arena_
+* [Geometry of the game: coordinate systems](Geometry-of-the-game:-coordinate-systems) for the ‹Game World› and ‹Game Boards›
+* [Geometry of the game: explainer](Geometry-of-the-game:-explainer) what problems do we need to solve?
 
 ## Realization
 
