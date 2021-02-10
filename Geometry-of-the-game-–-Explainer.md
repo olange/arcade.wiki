@@ -2,8 +2,11 @@
 
 1. ‹World Space› `TODO` 2D & 3D topographies / physical world (lat/long) coordinates;
    * matching a ‹Game World›, partitioned in: areas/arenas/zones; and ‹Game Boards›;
-   * ‹Game Boards›, subdivided in adjacent cells – having in turn faces, edges and vertices.
-2. ‹Screen Space› `TODO` 2D topography / pixels coordinates.
+   * ‹Game Boards›, subdivided in adjacent cells – having in turn faces, edges and vertices;
+   * coordinate transformations from _points_ in ‹World Space› to _points_ in ‹Game World›.
+2. ‹Screen Space› `TODO` 2D topography / pixels coordinates
+   * coordinate transformations from _points_ in ‹Game World› to _points_ in ‹Screen Space›;
+   * coordinate transformations from _points_ in ‹Game Board› to _points_ in ‹Screen Space›.
 
 ---
 
@@ -13,7 +16,7 @@
    * Serialization of individual H3 and hexagrid coordinates
    * Serialization of the state of the ‹Game World›
 4. [Game Boards](#game-boards--hexagrids)
-   * Locate individual components of a ‹Game Board›: faces, edges and vertices
+   * Locate individual components of a ‹Game Board›: faces, edges, vertices — and _points_!
    * Find neighbors of a cell in a ‹Game Board›
    * Find shortest path between two cells in a ‹Game Board›
    * Serialization of the state of a ‹Game Board›
