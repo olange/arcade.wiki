@@ -27,6 +27,16 @@
    * Serialization of the _links_ between two cells of _different_ ‹Game Boards›
    * Find shortest path between two cells of _different_ ‹Game Boards›
 
+# Grids come in all flavors
+
+## Toroidal Square Grid
+
+![Toroidal Square Grid](images/20210210-mhwombat-toroidal-square-grid.png) (Source: [mhwombat/grid › wiki › square tiles](https://github.com/mhwombat/grid/wiki/Square-tiles))
+
+## Cylindric Triangular Grid
+
+![Cylindrical Triangular Grid](images/20210210-mhwombat-cylindrical-triangular-grid.png) (Source: [mhwombat/grid › wiki › triangular tiles](https://github.com/mhwombat/grid/wiki/Triangular-tiles))
+
 # See also
 
 * [#17](https://github.com/olange/arcade/issues/17) Coordinate systems for ‹game world› and ‹game boards›
