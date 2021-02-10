@@ -15,6 +15,6 @@
   * Serialization of the _links_ between two cells of _different_ ‹Game Boards›
   * Find shortest path between two cells of _different_ ‹Game Boards›
 
-# See also
+# See also
 
 * [#17](https://github.com/olange/arcade/issues/17) Coordinate systems for ‹game world› and ‹game boards›
