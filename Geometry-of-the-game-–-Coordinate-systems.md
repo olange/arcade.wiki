@@ -44,3 +44,7 @@ Grid cells in vicinity
 # Hyperspace · graphs
 
 `TODO`
+
+# See also
+
+* [#17](https://github.com/olange/arcade/issues/17) Coordinate systems for ‹game world› and ‹game boards›
