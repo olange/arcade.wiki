@@ -3,10 +3,12 @@
 1. ‹World Space› `TODO` 2D & 3D topographies / physical world (lat/long) coordinates;
    * matching a ‹Game World›, partitioned in: areas/arenas/zones; and ‹Game Boards›;
    * ‹Game Boards›, subdivided in adjacent cells – having in turn faces, edges and vertices;
-   * coordinate transformations from _points_ in ‹World Space› to _points_ in ‹Game World›.
+   * coordinate transformations from _points_ in ‹World Space› to _points/parts_ in ‹Game World›;
+   * inverse transformations from _points/parts_ in ‹Game World/Board› to _points_ in ‹World Space›.
 2. ‹Screen Space› `TODO` 2D topography / pixels coordinates
-   * coordinate transformations from _points_ in ‹Game World› to _points_ in ‹Screen Space›;
-   * coordinate transformations from _points_ in ‹Game Board› to _points_ in ‹Screen Space›.
+   * coordinate transformations from _points/parts_ in ‹Game World› to _points_ in ‹Screen Space›;
+   * coordinate transformations from _points/parts_ in ‹Game Board› to _points_ in ‹Screen Space›;
+   * inverse transformations from _points_ in ‹Screen Space› to _points/parts_ in ‹Game World/Board›.
 
 ---
 
