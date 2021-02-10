@@ -7,7 +7,7 @@ See the [explainer](Geometry-of-the-game-–-Explainer) page for a description o
   * Serialization of the state of the ‹Game World›
 * [Game Boards · hexagrids](#game-boards--hexagrids)
   * Locate individual components of a ‹Game Board›: faces, edges and vertices
-  * Find neighbors of a cell in a ‹Game Board›
+  * Find neighbors of a cell in a ‹Game Board› — [relationships between the _parts_ of a cell and the _other parts_ in their vicinity](http://www-cs-students.stanford.edu/~amitp/game-programming/grids/#relationships)
   * Find shortest path between two cells in a ‹Game Board›
   * Serialization of the state of a ‹Game Board›
 * [Hyperspace · graphs](#hyperspace--graphs)
