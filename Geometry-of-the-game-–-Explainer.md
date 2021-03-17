@@ -17,6 +17,7 @@
    * Find neighbors of a ‹Game Board› in the ‹Game World›
    * Serialization of individual H3 and hexagrid coordinates
    * Serialization of the state of the ‹Game World›
+   * Location of origin game board (just to start playing with things): `8f1f91ad1b84456` (see [comment in #17](https://github.com/olange/arcade/issues/17#issuecomment-801306511))
 4. [Game Boards](#game-boards--hexagrids)
    * Locate individual components of a ‹Game Board›: faces, edges, vertices — and _points_!
    * Find neighbors of a cell in a ‹Game Board›
